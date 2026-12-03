@@ -87,6 +87,8 @@ class ErrorHandlerDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\ErrorHandlerExtension\Dependency\Plugin\ExceptionHandlerStrategyPluginInterface>
      */
     protected function getExceptionHandlerStrategyPlugins(): array
