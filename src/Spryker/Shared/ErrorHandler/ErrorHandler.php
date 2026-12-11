@@ -15,7 +15,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Throwable;
 
 /**
- * @SuppressWarnings(PHPMD.ExitExpression)
+ * @SuppressWarnings("PHPMD.ExitExpression")
  */
 class ErrorHandler
 {
