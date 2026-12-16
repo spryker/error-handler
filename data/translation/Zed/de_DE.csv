@@ -1,4 +1,6 @@
 Error,Fehler
+error-handler.error-403.subtitle,"Sie haben keinen Zugriff auf diese Seite."
+error-handler.error-403.text,"Ihr Konto ist nicht berechtigt, sie zu öffnen. Melden Sie sich mit einem berechtigten Konto an oder bitten Sie einen Administrator um die Berechtigung."
 error-handler.error-404.subtitle,"Wir konnten die Seite, die Sie suchen, nicht finden."
 error-handler.error-404.text,"Sie wurde möglicherweise verschoben, umbenannt oder Sie haben keinen Zugriff darauf."
 error.back,Zurück

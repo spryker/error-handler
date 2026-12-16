@@ -1,4 +1,6 @@
 Error,Error
+error-handler.error-403.subtitle,"You do not have access to this page."
+error-handler.error-403.text,"Your account is not permitted to open it. Sign in with an account that has access, or ask an administrator for permission."
 error-handler.error-404.subtitle,"We couldn't find the page you were looking for."
 error-handler.error-404.text,"It may have been moved, renamed, or you might not have access to it."
 error.back,Back

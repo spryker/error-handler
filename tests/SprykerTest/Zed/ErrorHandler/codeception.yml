@@ -18,3 +18,9 @@ suites:
         modules:
             enabled:
                 - Asserts
+    Communication:
+        path: Communication
+        actor: ErrorHandlerCommunicationTester
+        modules:
+            enabled:
+                - Asserts
